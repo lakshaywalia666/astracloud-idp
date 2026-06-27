@@ -1,0 +1,20 @@
+sequenceDiagram
+    participant Dev as Developer
+    participant GH as GitHub
+    participant CI as GitHub Actions
+    participant SQ as SonarQube
+    participant TR as Trivy
+    participant HB as Harbor
+    participant GO as GitOps Repo
+    participant AR as Argo CD
+    participant K8S as K3s
+
+    Dev->>GH: Push code
+    GH->>CI: Trigger pipeline
+    CI->>CI: Run tests
+    CI->>SQ: Code quality scan
+    CI->>TR: Image and IaC scan
+    CI->>HB: Push Docker image
+    CI->>GO: Update Helm image tag
+    AR->>GO: Detect change
+    AR->>K8S: Sync deployment

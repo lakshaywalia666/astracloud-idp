@@ -1,0 +1,17 @@
+sequenceDiagram
+    participant User as User
+    participant BS as Backstage
+    participant Template as Template Engine
+    participant GH as GitHub
+    participant CI as GitHub Actions
+    participant Argo as Argo CD
+    participant K8s as K3s
+
+    User->>BS: Create new service
+    BS->>Template: Load selected template
+    Template->>GH: Create repository
+    Template->>GH: Add Dockerfile, Helm, CI, docs
+    GH->>CI: Run initial pipeline
+    CI->>Argo: Update GitOps state
+    Argo->>K8s: Deploy app
+    K8s->>User: App URL ready

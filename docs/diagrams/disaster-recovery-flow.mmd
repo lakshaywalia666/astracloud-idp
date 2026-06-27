@@ -1,0 +1,15 @@
+flowchart TD
+    Home[Home Server Production] --> Backup[Daily Backup]
+    Backup --> Velero[Velero Resource Backup]
+    Backup --> Longhorn[Longhorn Volume Backup]
+    Backup --> MinIO[MinIO Backup Storage]
+
+    Failure[Home Server Failure Simulation] --> Jenkins[Jenkins DR Job]
+    Jenkins --> TF[Terraform Create Cloud Infra]
+    TF --> Ansible[Ansible Install K3s]
+    Ansible --> Argo[Install Argo CD]
+    Argo --> Deploy[Deploy Apps from GitOps]
+    Deploy --> Restore[Restore Backup]
+    Restore --> DNS[Switch DNS / Tunnel]
+    DNS --> Live[App Live from Cloud]
+    Live --> Destroy[Terraform Destroy]
