@@ -2,7 +2,7 @@
 
 ## Project Name
 
-**AstraCloud IDP: Zero-Cost Multi-Cloud Internal Developer Platform**
+**AstraCloud Developer Platform: Zero-Cost Multi-Cloud Internal Developer Platform**
 
 ## Mission
 

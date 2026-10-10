@@ -2,7 +2,7 @@
 
 ## Overview
 
-AstraCloud IDP has four major layers:
+AstraCloud Developer Platform has four major layers:
 
 1. Developer Experience Layer
 2. CI/CD and DevSecOps Layer

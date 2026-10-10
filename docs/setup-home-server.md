@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The home server will be the primary production platform for AstraCloud IDP.
+The home server will be the primary production platform for AstraCloud Developer Platform.
 
 ## Minimum Requirements
 

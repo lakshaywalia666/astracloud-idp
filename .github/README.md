@@ -1,5 +1,5 @@
-# .github
-
-This folder is part of AstraCloud IDP.
-
-Contents will be added in upcoming phases.
+# .github
+
+This folder is part of AstraCloud Developer Platform.
+
+Contents will be added in upcoming phases.
