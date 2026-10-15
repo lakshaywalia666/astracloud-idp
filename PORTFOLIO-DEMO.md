@@ -1,7 +1,5 @@
-# AstraCloud Developer Platform: portfolio demonstration
+# Demonstration scope
 
-Self-service developer-platform foundations and GitOps templates.
+The Docker demonstration serves a static source walkthrough. The portfolio browser edition is a fictional workflow exercise. Neither creates repositories, provisions infrastructure or operates a cluster.
 
-These images contain the cleaned application source, without production databases or private configuration. They are stored in a private Docker Hub repository. Runtime secrets are supplied by the local demo launcher.
-
-- `lakshaywalia666/portfolio-demos:astracloud-developer-platform-source-20261010-1`
+Build the walkthrough from this public source with `docker build -f Dockerfile.demo -t astracloud-walkthrough .`. No private registry access is required.
