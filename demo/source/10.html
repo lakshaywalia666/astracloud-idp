@@ -6,8 +6,8 @@ Create a professional project foundation before installing anything.
 
 ## Checklist
 
-- [ ] Create GitHub repository named `astracloud-idp`.
-- [ ] Push this starter folder to GitHub.
+- [x] Create GitHub repository named `astracloud-idp`.
+- [x] Push this starter folder to GitHub.
 - [ ] Update domain placeholders.
 - [ ] Decide final domain/subdomain names.
 - [ ] Add your GitHub username/org name in docs.
